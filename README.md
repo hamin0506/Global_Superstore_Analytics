@@ -62,7 +62,7 @@ The report has five pages: Executive Overview, Sales Performance, Profit Analysi
 <img width="1297" height="727" alt="image" src="https://github.com/user-attachments/assets/319759a9-78f2-44aa-9a17-5ce7c6f71571" />
 
 **Sales Performance**
-<img width="1302" height="727" alt="image" src="https://github.com/user-attachments/assets/bf5b658e-857d-4e4e-a48d-c6535a7208de" />
+<img width="1301" height="726" alt="image" src="https://github.com/user-attachments/assets/3ada9d65-e4ae-44c8-b279-1d112febbd50" />
 
 **Profit Analysis**
 <img width="1292" height="722" alt="image" src="https://github.com/user-attachments/assets/1579b3aa-21ae-4952-9f64-d8894f430a63" />
