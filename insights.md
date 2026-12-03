@@ -2,8 +2,6 @@
 
 > **Main finding:** Sales growth is positive, but profitability varies sharply across discount bands, product groups, markets, and customers. Management should investigate concentrated sources of losses before expanding sales through additional discounts.
 
-This document supports a Power BI portfolio project built with **Power Query, dimensional modeling, and DAX**. SQL was not used in the original project. It develops the business interpretation of the supplied CSV and distinguishes observed results, hypotheses, and proposed actions.
-
 **Scope:** January 2011–December 2014, all records, without dashboard filters. Monetary values use USD formatting consistent with the original report; the original source documentation should confirm the currency convention.
 
 **Validation status:** The results below were independently recalculated from the supplied CSV. They are not confirmation that the revised DAX measures have been refreshed or visually validated in Power BI Desktop. Recommendations have not been implemented or tested as business interventions.
@@ -390,35 +388,3 @@ Before exporting final screenshots:
 5. Validate product mappings before publishing product-name rankings.
 6. Confirm the definition of Sales before presenting a monetary discount amount. If Sales is post-discount revenue, `Sales × Discount` does not reconstruct the discount from the undiscounted price.
 7. Reconcile whole-period totals and selected-year totals after refreshing Power BI.
-
-## 11. Limitations and reproducibility
-
-### Interpretation limits
-
-- This is an academic sample-data case study, not evidence of a completed consulting engagement or realized business impact.
-- The original download URL, data-generation details, currency convention, and redistribution terms remain to be confirmed. No unverified source or license is asserted here.
-- Profit definitions are not sufficiently documented to classify the field as gross, operating, or net accounting profit. “Net profit” in this document means the sum of positive and negative values in the supplied Profit field.
-- Observational patterns do not establish causality. Product, country, and discount effects overlap.
-- There is no promotion identifier, acquisition cost, true acquisition date, receipt date, promised delivery date, inventory record, or intervention outcome in the supplied CSV.
-- Historical comparisons and hypothetical margin scenarios must not be presented as achieved improvements.
-- Raw CSV category totals should be reconciled with the Power BI dimension mappings before final publication.
-
-### Reproduction rules
-
-1. Read the source CSV as Windows-1252 and parse dates as day-month-year.
-2. Preserve the source line grain. A repeated Order ID is not by itself evidence of a duplicate record.
-3. Aggregate sales and profit using the source numeric fields.
-4. Calculate margins from aggregate sums, rather than averaging line-level percentages.
-5. Assign the discount bands using the documented non-overlapping boundaries.
-6. For order-level metrics, group by Order ID, Customer ID, and Order Date before counting orders or testing total order profit.
-7. For customer profitability, sum Profit by Customer ID across the stated observation period.
-8. Keep the complete dataset scope for the headline results; disclose any filters used for subsequent comparisons.
-9. Round only for presentation. Small rounding differences may occur when Power Query uses fixed-decimal currency types.
-
-Source-file SHA-256:
-
-```text
-f4653031058bce3c6c510e0d113144133b36f83fa9bf03c03d66cf6c0567b89c
-```
-
-The hash identifies the exact CSV used for this validation. The findings can be recalculated in Power Query and DAX; SQL is not required.
