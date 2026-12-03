@@ -58,6 +58,22 @@ The main model contains:
 
 The report has five pages: Executive Overview, Sales Performance, Profit Analysis, Customer Analysis, and Operations. Dashboard previews will be added after the metric corrections are validated.
 
+**Executive Overview**
+<img width="1297" height="727" alt="image" src="https://github.com/user-attachments/assets/319759a9-78f2-44aa-9a17-5ce7c6f71571" />
+
+**Sales Performance**
+<img width="1302" height="727" alt="image" src="https://github.com/user-attachments/assets/bf5b658e-857d-4e4e-a48d-c6535a7208de" />
+
+**Profit Analysis**
+<img width="1292" height="722" alt="image" src="https://github.com/user-attachments/assets/1579b3aa-21ae-4952-9f64-d8894f430a63" />
+
+**Customer Analysis**
+<img width="1300" height="727" alt="image" src="https://github.com/user-attachments/assets/6d4b5b64-4cc5-47ce-9ee9-2015b1ec28dd" />
+
+**Operations**
+<img width="1292" height="722" alt="image" src="https://github.com/user-attachments/assets/833f9a7b-ca53-4396-a66d-167d2ad6cf01" />
+
+
 ## Performance snapshot
 
 These figures cover the complete CSV, without report filters. Profit margin is total profit divided by total sales.
